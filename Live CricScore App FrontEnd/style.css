@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #050816, #0f172a, #111827);
+    padding: 30px;
+    overflow-x: hidden;
+    color: white;
+}
+
+/* Background Cricket Images */
+
+.left-cricket {
+    position: fixed;
+    left: -30px;
+    bottom: 0;
+    width: 260px;
+    opacity: 0.05;
+    z-index: 0;
+}
+
+.right-cricket {
+    position: fixed;
+    right: -20px;
+    top: 100px;
+    width: 240px;
+    opacity: 0.05;
+    z-index: 0;
+}
+
+/* Container */
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 35px;
+    color: #ffffff;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+/* Search Box */
+
+#input {
+    width: 100%;
+    padding: 18px 22px;
+    border: none;
+    outline: none;
+    border-radius: 18px;
+    background: #1e293b;
+    color: white;
+    font-size: 17px;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+#input::placeholder {
+    color: #94a3b8;
+}
+
+/* Match Cards */
+
+.match-card {
+    background: linear-gradient(135deg, #111827, #1e293b);
+    border: 1px solid rgba(255,255,255,0.06);
+    color: white;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.match-card:hover {
+    transform: translateY(-5px);
+    border-color: #06b6d4;
+    box-shadow: 0 0 18px rgba(6,182,212,0.35);
+}
+
+/* Details Card */
+
+.details-card {
+    background: linear-gradient(135deg, #111827, #1e293b);
+    padding: 35px;
+    border-radius: 28px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Match Title */
+
+.details-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+    color: white;
+    line-height: 1.5;
+}
+
+/* Text */
+
+.details-card p {
+    color: #e2e8f0;
+    font-size: 18px;
+    margin-bottom: 15px;
+    line-height: 1.9;
+}
+
+/* Labels */
+
+.details-card strong {
+    color: #38bdf8;
+}
+
+/* Status */
+
+.status {
+    text-align: center;
+    color: #22c55e !important;
+    font-size: 22px !important;
+    font-weight: bold;
+    margin-bottom: 25px !important;
+}
+
+/* Team Logos */
+
+.team-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 30px 0;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 8px;
+    background: #0f172a;
+    border: 2px solid rgba(255,255,255,0.08);
+    box-shadow: 0 0 18px rgba(56,189,248,0.18);
+}
+
+/* VS */
+
+.team-logos h2 {
+    color: #38bdf8;
+    font-size: 34px;
+}
+
+/* Back Button */
+
+.back-btn {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #06b6d4, #3b82f6);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 22px rgba(6,182,212,0.3);
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px rgba(6,182,212,0.5);
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    body {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    #input {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    .match-card {
+        font-size: 16px;
+        padding: 18px;
+    }
+
+    .details-card {
+        padding: 24px;
+    }
+
+    .details-card h2 {
+        font-size: 24px;
+    }
+
+    .details-card p {
+        font-size: 16px;
+    }
+
+    .team-logos {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .left-cricket,
+    .right-cricket {
+        width: 110px;
+    }
+}
